@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asir"
+version = "1.1.0"
+description = "Asir (اسیر): rate limiting, token budgets, bans, jailbreak / prompt-injection shield and safe upstream calls for bots and APIs"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+telegram = ["python-telegram-bot>=20"]
+
+[project.scripts]
+asir = "asir.__main__:main"
+
+[tool.setuptools]
+packages = ["asir"]
